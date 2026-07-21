@@ -1,0 +1,13 @@
+{
+  "name": "prompt-hasher",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Stable hashes for prompt bodies with configurable normalization",
+  "author": "Liam B.",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --experimental-strip-types --test tests/*.test.ts",
+    "check": "node --experimental-strip-types --check src/cli.ts"
+  }
+}
